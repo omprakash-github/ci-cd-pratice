@@ -1,33 +1,23 @@
-name: "building ci cd project"
+name: HTML CI/CD Pipeline
+
 on:
- push:
-  branches:  
-   - main
+  push:
+    branches:
+      - main
+
 jobs:
- build:
-  runs-on: ubuntu-latest
-  steps:
-    - name: checkout code
-      uses: actions/checkout@v4
+  test:
+    runs-on: ubuntu-latest
 
-    - name: Run a code
-      run: echo "hello devops enginner"
-   
-    - name: check files 
-      run: |
-        ls -la
-        pwd  
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
 
- test:
-  runs-on: ubuntu-latest
-  needs: build
-  steps:
-    - name: test build
-      run: echo "test build"
-    
-    - name: check system
-      run: |
-        whoami
-        hostname
-        uname -a
-    
+      - name: Check HTML file
+        run: |
+          echo "Checking HTML file..."
+          test -f index.html
+          echo "HTML file exists!"
+
+      - name: Display HTML content
+        run: cat index.html
