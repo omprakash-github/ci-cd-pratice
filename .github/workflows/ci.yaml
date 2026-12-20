@@ -29,5 +29,5 @@ jobs:
       run: |
         whoami
         hostname
-        unname -a
+        uname -a
     
