@@ -14,3 +14,8 @@ jobs:
         run: echo "hello world"
       - name: run tests
         run: echo "running tests"
+  om: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: second job
+        run: echo "this is the second job"
