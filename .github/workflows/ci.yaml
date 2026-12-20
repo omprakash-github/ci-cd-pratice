@@ -18,3 +18,16 @@ jobs:
         ls -la
         pwd  
 
+test:
+  runs-on: ubuntu-latest
+  needs: build
+  steps:
+    - name: test build
+      run: echo "test build"
+    
+    - name: check system
+      run: |
+        whoami
+        hostname
+        unname -a
+    
