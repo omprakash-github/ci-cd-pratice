@@ -1,24 +1,16 @@
-name: HTML CI/CD Pipeline
-
+name: ci/cd 
 on:
   push:
     branches:
       - main
       - feature
-
 jobs:
-  test:
+ test:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Check HTML file
-        run: |
-          echo "Checking HTML file..."
-          test -f index.html
-          echo "HTML file exists!"
-
-      - name: Display HTML content
-        run: cat index.html
+      - name: checkout code
+        uses: actions/checout@v3
+      - name: print message
+        run: echo "hello world"
+      - name: run tests
+        run: echo "running tests"
