@@ -20,3 +20,4 @@ jobs:
           script: |
             mkdir myfolder
             echo "Folder created successfully"
+            echo "my name is ompprakash" > /myfolder/omp.txt
