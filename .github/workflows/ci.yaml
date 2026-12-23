@@ -21,3 +21,4 @@ jobs:
             mkdir -p myfolder
             echo "Folder created successfully"
             echo "my name is ompprakash" > myfolder/omp.txt
+            git clone https://github.com/omprakash-github/ci-cd-pratice.git
