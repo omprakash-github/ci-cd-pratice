@@ -18,6 +18,6 @@ jobs:
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            mkdir myfolder
+            mkdir -p myfolder
             echo "Folder created successfully"
-            echo "my name is ompprakash" > /myfolder/omp.txt
+            echo "my name is ompprakash" > myfolder/omp.txt
